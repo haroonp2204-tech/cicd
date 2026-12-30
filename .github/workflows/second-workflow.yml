@@ -1,9 +1,6 @@
 name: Second Workflow
 on: 
-  workflow_run:
-  workflows: ["First Workflow"]
-  types:
-    - completed
+  push
 jobs: 
       first-job:
               runs-on: ubuntu-latest
