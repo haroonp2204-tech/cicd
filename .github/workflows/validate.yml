@@ -1,5 +1,9 @@
 name: validate
-on: push
+on: 
+    workflow_run:
+    workflows: ["Second Workflow"]
+    types:
+      - completed
 jobs:
     validate-html:
                 runs-on: ubuntu-latest
