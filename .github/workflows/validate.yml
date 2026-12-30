@@ -1,7 +1,7 @@
 name: validate
 on: 
     workflow_run:
-    workflows: ["Second Workflow"]
+    workflows: [Second Workflow]
     types:
       - completed
 jobs:
