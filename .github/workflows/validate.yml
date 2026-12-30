@@ -7,6 +7,8 @@ jobs:
                       - name: get repo code
                         uses: actions/checkout@v3
                       - name: validate html
-                        run: test -f index.html
+                        run: test -f hhh.html
                       - name: validate js
                         run: test -f script.js
+                      - name: validate js code
+                        run: node --check script.js
