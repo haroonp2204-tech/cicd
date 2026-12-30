@@ -8,5 +8,4 @@ jobs:
                      run: echo "github initiated"
                    - name: github end
                      run: echo "github ended"
-                     exit-code: 1
 
